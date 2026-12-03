@@ -9,7 +9,6 @@ const VOICE_VIDEOS = [
   { title: 'Digital Future', description: 'Envisioning and shaping the technological world of tomorrow', videoId: '1092448406' },
   { title: 'Lifelong Learning', description: 'Education never stops — it evolves with you', videoId: '1092448821' },
   { title: 'Digital Resilience', description: 'Building adaptability and strength through digital empowerment', videoId: '1092449114' },
-  { title: 'Empowering the University', description: 'How the Foundation fuels German UDS progress every day', videoId: '1094752301' },
 ];
 
 /** Public file: Satzung German University of Digital Science Foundation June 2025 en.pdf */
