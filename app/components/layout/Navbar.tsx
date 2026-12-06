@@ -345,9 +345,9 @@ const Navbar = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden glass-panel border-t border-white/30 shadow-lg overflow-hidden"
+            className="md:hidden glass-panel border-t border-white/30 shadow-lg overflow-hidden pb-[max(1rem,env(safe-area-inset-bottom))]"
           >
-            <div className="px-4 py-4 space-y-1 max-h-[70vh] overflow-y-auto">
+            <div className="px-4 pt-4 pb-2 space-y-1 max-h-[70vh] overflow-y-auto">
               {navItems.map((item) =>
                 item.dropdownItems ? (
                   <div key={item.name}>
