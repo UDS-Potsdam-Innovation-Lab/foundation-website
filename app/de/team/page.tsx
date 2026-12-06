@@ -58,18 +58,18 @@ export default function Team() {
       bio: 'Marie Greune-Martin ist Assistentin der Geschäftsführung an der German University of Digital Sciences und arbeitet dort seit Juni 2025. Sie hat einen Masterabschluss in Psychologie, studierte in Erfurt und Jena und absolvierte eine Zusatzqualifikation in Praktischer Personalwirtschaft. Vor ihrer Tätigkeit bei der German UDS arbeitete sie im Bildungssektor und unterstützte Schulen sowie die Entwicklung von Schülerinnen und Schülern.',
     },
     {
-      name: 'Prof. Dr. Udo Mildenberger',
+      name: 'Dr. Astrid Abend',
       title: 'Stiftungsrat',
-      email: 'mildenb@hdm-stuttgart.de',
-      image: '/Udo%20Mildenberger.jpg',
-      bio: 'Udo Mildenberger ist seit 2008 Professor für Betriebswirtschaftslehre insbesondere Rechnungswesen und Controlling im Studiengang Wirtschaftsinformatik und Digitale Medien der Hochschule der Medien Stuttgart. Darüber hinaus ist er seit 1999 als Dozent in virtuellen Studiengängen an unterschiedlichen Universitäten und Hochschulen im In- und Ausland tätig. In der Zeit von 2010 bis 2023 hat er Digitale Lehrmodelle als Dekan der Fakultät für Information und Kommunikation der Hochschule der Medien mitentwickelt und vorangetrieben.',
+      email: '',
+      image: '/Astrid%20Abend.jpg',
+      bio: '',
     },
     {
-      name: 'Sabine Baumann',
+      name: 'Waltraud Stolle-Beneke',
       title: 'Stiftungsrat',
-      email: 'sabaumann@sabaconsulting.de',
-      image: '/Sabine%20Baumann.jpg',
-      bio: 'Sabine Baumann verfügt über mehr als 30 Jahre Erfahrung im Finanzwesen. Als geschäftsführende Gesellschafterin der SABA Sabine Baumann Unternehmensberatung und der SABA Consulting & Brokerage GmbH berät sie Unternehmen in den Bereichen Corporate Finance, M&A, Restrukturierung und Interim-CFO-Mandate im DACH-Raum. Sie ist Mitglied der German UDS Foundation.',
+      email: '',
+      image: '/Waltraud%20Stolle-Beneke.jpg',
+      bio: '',
     },
   ];
 
@@ -298,6 +298,7 @@ export default function Team() {
                             >
                               {teamMembers[currentIndex].title}
                             </motion.p>
+                            {teamMembers[currentIndex].bio && (
                             <motion.p
                               className="text-gray-600 leading-relaxed text-sm mb-4 md:mb-6 max-h-[120px] md:max-h-none overflow-y-auto md:overflow-visible"
                               initial={{ opacity: 0, y: 12 }}
@@ -306,14 +307,17 @@ export default function Team() {
                             >
                               {teamMembers[currentIndex].bio}
                             </motion.p>
+                            )}
                           </div>
                           <div className="flex flex-wrap gap-2 md:gap-3 pt-3 flex-shrink-0 border-t border-gray-100 md:border-0 md:pt-0">
+                            {teamMembers[currentIndex].email && (
                             <a
                               href={`mailto:${teamMembers[currentIndex].email}`}
                               className="inline-flex items-center px-5 py-2.5 bg-[#0066FF] hover:bg-[#0052CC] text-white rounded-xl font-medium transition-colors"
                             >
                               Kontakt
                             </a>
+                            )}
                             {teamMembers[currentIndex].videoUrl && (
                               <button
                                 type="button"
