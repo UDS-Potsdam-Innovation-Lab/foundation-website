@@ -62,7 +62,7 @@ export default function Page() {
             className="max-w-3xl"
           >
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-              German UDS Ökosystem
+              Digital Science Ökosystem
             </h1>
             <p className="text-xl text-white/80 max-w-2xl">
               Verständnis für Struktur und Synergien unserer Organisation

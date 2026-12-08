@@ -72,8 +72,8 @@ export default function Page() {
     },
     {
       icon: Globe2,
-      title: 'German UDS Ökosystem',
-      desc: 'Verstehen Sie das erweiterte German UDS Ökosystem.',
+      title: 'Digital Science Ökosystem',
+      desc: 'Verstehen Sie das erweiterte Digital Science Ökosystem.',
       href: '/de/ecosystem',
       accent: 'blue',
       large: false,

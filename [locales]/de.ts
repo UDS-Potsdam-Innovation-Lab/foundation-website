@@ -4,7 +4,7 @@ const de = {
     about: "Über uns",               // ✅ Corrected from "About"
     values: "Werte",
     whatWeDo: "Was wir tun",
-    ecosystem: "German UDS Ökosystem",
+    ecosystem: "Digital Science Ökosystem",
     team: "Team",
     contact: "Kontakt",
   },
