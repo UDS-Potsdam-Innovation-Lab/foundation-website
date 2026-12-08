@@ -12,15 +12,15 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ds-foundation.de'),
-  title: 'UDS Foundation',
+  title: 'Digital Science Foundation',
   description:
-    'The German University of Digital Science Foundation supports digital science, research and education.',
+    'The Digital Science Foundation supports digital science, research and education.',
   openGraph: {
     type: 'website',
-    siteName: 'UDS Foundation',
-    title: 'UDS Foundation',
+    siteName: 'Digital Science Foundation',
+    title: 'Digital Science Foundation',
     description:
-      'The German University of Digital Science Foundation supports digital science, research and education.',
+      'The Digital Science Foundation supports digital science, research and education.',
     images: ['/UDS_foundation_logo_pos_rgb.png'],
   },
   twitter: { card: 'summary' },

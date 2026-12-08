@@ -113,7 +113,7 @@ export default function SupportPage() {
             <p className="text-base sm:text-xl text-gray-600">
               - Werden Sie Teil unserer Mission -
               <br />
-              Unterstützen Sie die German UDS Foundation mit Ihrer Spende
+              Unterstützen Sie die Digital Science Foundation mit Ihrer Spende
             </p>
           </motion.div>
         </div>

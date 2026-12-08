@@ -58,7 +58,7 @@ const Footer = () => {
               loading="lazy"
               decoding="async"
               src="/UDS_foundation_logo_neg-on-DarkBlue_rgb.png"
-              alt="German University of Digital Science Foundation"
+              alt="Digital Science Foundation"
               className="h-10 w-auto mb-4"
             />
             <p className="text-sm text-white">
@@ -89,7 +89,7 @@ const Footer = () => {
 
         <div className="mt-8 pt-8 border-t border-white/30 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-center text-white">
-            © {new Date().getFullYear()} German University of Digital Science Foundation. All rights reserved.
+            © {new Date().getFullYear()} Digital Science Foundation. All rights reserved.
           </p>
           <div className="flex gap-4">
             <Link href={currentLocale === 'en' ? '/privacy' : `/${currentLocale}/privacy`} className="text-sm text-white hover:text-orange-300">

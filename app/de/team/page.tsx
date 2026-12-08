@@ -32,7 +32,7 @@ export default function Team() {
       email: 'mike.friedrichsen@german-uds.de',
       image: '/Mike-1.jpg',
       videoUrl: 'https://player.vimeo.com/video/1092448322?badge=0&autopause=0&app_id=58479',
-      bio: 'Mike Friedrichsen war 25 Jahre Professor für Wirtschaftsinformatik und Digitale Medien an der Hochschule der Medien Stuttgart und ist Gründungsstifter der German UDS Foundation. Seit 2023 ist er Mitbegründer und Gründungspräsident der German University of Digital Science sowie Geschäftsführer der Trägergesellschaft German UDS gGmbH.',
+      bio: 'Mike Friedrichsen war 25 Jahre Professor für Wirtschaftsinformatik und Digitale Medien an der Hochschule der Medien Stuttgart und ist Gründungsstifter der Digital Science Foundation. Seit 2023 ist er Mitbegründer und Gründungspräsident der German University of Digital Science sowie Geschäftsführer der Trägergesellschaft German UDS gGmbH.',
     },
     {
       name: 'Syster Friedrichsen',
@@ -154,7 +154,7 @@ export default function Team() {
                   Über uns
                 </h1>
                 <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-                  Die German UDS Foundation unterstützt die German University of Digital Science durch die
+                  Die Digital Science Foundation unterstützt die German University of Digital Science durch die
                   Förderung innovativer Bildungs- und Forschungsprojekte im Bereich der digitalen
                   Wissenschaften. Die Stiftung ist offiziell anerkannt durch die Senatsverwaltung für
                   Justiz und Verbraucherschutz.
@@ -383,7 +383,7 @@ export default function Team() {
                   Stimmen der Stiftung
                 </h2>
                 <p className="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto px-2">
-                  Hören Sie, warum unsere Vorstandsmitglieder an die Mission der German UDS Foundation
+                  Hören Sie, warum unsere Vorstandsmitglieder an die Mission der Digital Science Foundation
                   glauben
                 </p>
               </motion.div>
