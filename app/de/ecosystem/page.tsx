@@ -19,7 +19,7 @@ export default function Page() {
       image: '/german-uds.jpg',
     },
     {
-      title: 'German UDS Stiftung',
+      title: 'Digital Science Foundation',
       description: 'Treibt Finanzierung und Strategie für digitale Bildung voran, bietet gezielte finanzielle Unterstützung und strategische Ausrichtung für die Zukunft.',
       image: '/german-uds-foundation.jpg',
     },
