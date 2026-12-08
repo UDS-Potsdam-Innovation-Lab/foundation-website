@@ -56,32 +56,32 @@ export default function SupportPage() {
     {
       title: "Donations",
       description: "Support our initiatives with flexible giving options",
-      image: "/support/1.png",
+      image: "/support/1.jpg",
     },
     {
       title: "Endowments",
       description: "Leave a legacy through sustainable funding",
-      image: "/support/2.png",
+      image: "/support/2.jpg",
     },
     {
       title: "Project Support",
       description: "Back projects that align with your interests",
-      image: "/support/3.png",
+      image: "/support/3.jpg",
     },
     {
       title: "Corporate Partnerships",
       description: "Collaborate with us to drive innovation",
-      image: "/support/4.png",
+      image: "/support/4.jpg",
     },
     {
       title: "Research Funding",
       description: "Fuel groundbreaking research and education",
-      image: "/support/5.png",
+      image: "/support/5.jpg",
     },
     {
       title: "Infrastructure Support",
       description: "Help build and maintain our digital infrastructure",
-      image: "/support/6.png",
+      image: "/support/6.jpg",
     },
   ];
 
@@ -152,6 +152,8 @@ export default function SupportPage() {
                     <div className="flex flex-col min-h-[200px] sm:min-h-[220px] md:h-[280px]">
                       <div className="relative h-24 sm:h-28 md:h-[55%] w-full overflow-hidden shrink-0">
                         <img
+                          loading="lazy"
+                          decoding="async"
                           src={purpose.image}
                           alt={purpose.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
