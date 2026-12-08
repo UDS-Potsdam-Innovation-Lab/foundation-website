@@ -33,7 +33,7 @@ const Navbar = () => {
           <Link href="/" className="flex-shrink-0">
             <Image
               src="/UDS_foundation_logo_neg-on-DarkBlue_rgb.png"
-              alt="German University of Digital Science Foundation"
+              alt="Digital Science Foundation"
               width={180}
               height={40}
               className="h-10 w-auto"

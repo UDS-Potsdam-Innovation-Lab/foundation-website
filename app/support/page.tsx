@@ -264,7 +264,7 @@ export default function SupportPage() {
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">Tax Benefits</h3>
                     <p className="text-sm text-gray-600 mt-1 max-w-xl">
-                      The German UDS Foundation is authorized to issue certificates in accordance with
+                      The Digital Science Foundation is authorized to issue certificates in accordance with
                       Section 50 (1) of the Income Tax Ordinance.
                     </p>
                   </div>

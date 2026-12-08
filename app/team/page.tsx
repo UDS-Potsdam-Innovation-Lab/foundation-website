@@ -33,7 +33,7 @@ export default function Team() {
       image: '/Mike-1.jpg',
       videoUrl:
         'https://player.vimeo.com/video/1092448322?badge=0&autopause=1&app_id=58479&dnt=1&loop=0&title=0&byline=0&portrait=0',
-      bio: "Mike Friedrichsen was a professor of Business Informatics and Digital Media at Stuttgart Media University for 25 years and is a founding trustee of the German UDS Foundation. Starting in 2023, he became Co-Founder and Founding President of the German University of Digital Science, as well as CEO of the university's operating company, German UDS gGmbH.",
+      bio: "Mike Friedrichsen was a professor of Business Informatics and Digital Media at Stuttgart Media University for 25 years and is a founding trustee of the Digital Science Foundation. Starting in 2023, he became Co-Founder and Founding President of the German University of Digital Science, as well as CEO of the university's operating company, German UDS gGmbH.",
     },
     {
       name: 'Syster Friedrichsen',
@@ -157,7 +157,7 @@ export default function Team() {
                   About Us
                 </h1>
                 <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-                  The German UDS Foundation supports the German University of Digital Science by funding
+                  The Digital Science Foundation supports the German University of Digital Science by funding
                   innovative education and research in the field of digital science. The foundation
                   operates with official recognition, acknowledged by the Senatsverwaltung für Justiz
                   und Verbraucherschutz.
@@ -385,7 +385,7 @@ export default function Team() {
             className="text-center mb-8 sm:mb-12"
           >
             <h2 className="text-2xl sm:text-4xl font-bold text-gray-900 mb-2">Voices of the Foundation</h2>
-            <p className="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto px-2">Hear why our members of the executive board believe in the mission of the German UDS Foundation</p>
+            <p className="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto px-2">Hear why our members of the executive board believe in the mission of the Digital Science Foundation</p>
           </motion.div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-8">
             {VOICE_VIDEOS.map((video, index) => (
@@ -459,7 +459,7 @@ export default function Team() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-gray-900">
-                    Statutes of the German University of Digital Science Foundation
+                    Statutes of the Digital Science Foundation
                   </h3>
                 </div>
               </div>

@@ -313,7 +313,7 @@ export default function Values() {
             </blockquote>
             <div className="flex items-center justify-center gap-4">
               <div className="h-px w-12 bg-white/40" />
-              <p className="text-white/95 text-sm font-semibold tracking-wide">Statement from the German UDS Foundation</p>
+              <p className="text-white/95 text-sm font-semibold tracking-wide">Statement from the Digital Science Foundation</p>
               <div className="h-px w-12 bg-white/40" />
             </div>
           </motion.div>

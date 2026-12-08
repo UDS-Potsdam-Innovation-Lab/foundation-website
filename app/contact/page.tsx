@@ -33,7 +33,7 @@ export default function Contact() {
               >
                 <h2 className="text-xl sm:text-2xl font-bold mb-4 text-[#0066FF]">Address</h2>
                 <p className="text-sm sm:text-base">
-                  German UDS Foundation<br />
+                  Digital Science Foundation<br />
                   Marlene-Dietrich-Allee 14<br />
                   14482 Potsdam<br />
                   Germany
@@ -66,7 +66,7 @@ export default function Contact() {
                 <h2 className="text-xl sm:text-2xl font-bold mb-4 text-[#0066FF]">Donation Details</h2>
                 <div className="space-y-2 text-sm sm:text-base">
                   <p>
-                    <strong>German UDS Foundation:</strong>
+                    <strong>Digital Science Foundation:</strong>
                   </p>
                   <p>
                     <strong>IBAN:</strong><br />
@@ -98,7 +98,7 @@ export default function Contact() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="German UDS Foundation Location"
+                  title="Digital Science Foundation Location"
                 ></iframe>
               </div>
               <p className="text-sm text-gray-600 text-center mt-2">

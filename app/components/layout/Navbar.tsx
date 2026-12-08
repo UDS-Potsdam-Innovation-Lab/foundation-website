@@ -211,7 +211,7 @@ const Navbar = () => {
             >
               <Image
                 src="/UDS_foundation_logo_pos_rgb.png"
-                alt="German University of Digital Science Foundation"
+                alt="Digital Science Foundation"
                 width={180}
                 height={40}
                 className="h-8 sm:h-10 w-auto"

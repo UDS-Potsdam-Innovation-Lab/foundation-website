@@ -23,7 +23,7 @@ export default function PrivacyPolicy() {
             title: 'Introduction',
             content: (
               <>
-                German UDS Foundation ("we", "us", or "our") respects your privacy and is committed to protecting your
+                Digital Science Foundation ("we", "us", or "our") respects your privacy and is committed to protecting your
                 personal data. This Privacy Policy explains how we collect, process, and use personal information when
                 you visit our website or interact with us. We comply with the requirements of the EU General Data
                 Protection Regulation (GDPR) and the German Federal Data Protection Act (BDSG).
@@ -117,7 +117,7 @@ export default function PrivacyPolicy() {
             title: 'Data Protection Officer',
             content: (
               <address className="not-italic">
-                German UDS Foundation<br />
+                Digital Science Foundation<br />
                 Marlene-Dietrich-Allee 14<br />
                 14482 Potsdam, Germany<br />
                 Email:{' '}

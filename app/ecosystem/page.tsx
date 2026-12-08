@@ -19,7 +19,7 @@ export default function Page() {
       image: '/german-uds.jpg',
     },
     {
-      title: 'German UDS Foundation',
+      title: 'Digital Science Foundation',
       description: 'Drives funding and strategy for digital education for the future, offering funding support and strategic direction.',
       image: '/german-uds-foundation.jpg',
     },
