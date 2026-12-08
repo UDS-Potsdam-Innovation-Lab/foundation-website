@@ -55,6 +55,8 @@ export default function Programs() {
               >
                 <div className="relative h-48">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={program.image}
                     alt={program.title}
                     className="w-full h-full object-cover"
