@@ -23,7 +23,7 @@ export default function Datenschutz() {
             title: 'Einleitung',
             content: (
               <>
-                Die German UDS Foundation („wir“, „uns“ oder „unser“) respektiert Ihre Privatsphäre und verpflichtet sich, Ihre personenbezogenen Daten zu schützen. Diese Datenschutzerklärung erklärt, wie wir personenbezogene Informationen erfassen, verarbeiten und verwenden, wenn Sie unsere Website besuchen oder mit uns interagieren. Wir erfüllen die Anforderungen der EU-Datenschutz-Grundverordnung (DSGVO) und des Bundesdatenschutzgesetzes (BDSG).
+                Die Digital Science Foundation („wir“, „uns“ oder „unser“) respektiert Ihre Privatsphäre und verpflichtet sich, Ihre personenbezogenen Daten zu schützen. Diese Datenschutzerklärung erklärt, wie wir personenbezogene Informationen erfassen, verarbeiten und verwenden, wenn Sie unsere Website besuchen oder mit uns interagieren. Wir erfüllen die Anforderungen der EU-Datenschutz-Grundverordnung (DSGVO) und des Bundesdatenschutzgesetzes (BDSG).
               </>
             ),
           },
@@ -103,7 +103,7 @@ export default function Datenschutz() {
             title: 'Datenschutzbeauftragter',
             content: (
               <address className="not-italic">
-                German UDS Foundation<br />
+                Digital Science Foundation<br />
                 Marlene-Dietrich-Allee 14<br />
                 14482 Potsdam, Deutschland<br />
                 E-Mail:{' '}

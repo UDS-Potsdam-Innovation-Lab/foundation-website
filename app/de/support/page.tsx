@@ -265,7 +265,7 @@ export default function SupportPage() {
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">Steuervorteile</h3>
                     <p className="text-sm text-gray-600 mt-1 max-w-xl">
-                      Die German UDS Foundation ist berechtigt, Bescheinigungen gemäß §50 Abs.1 EStDV
+                      Die Digital Science Foundation ist berechtigt, Bescheinigungen gemäß §50 Abs.1 EStDV
                       auszustellen.
                     </p>
                   </div>

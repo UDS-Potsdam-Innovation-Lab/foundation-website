@@ -463,7 +463,7 @@ export default function Team() {
                     </div>
                     <div>
                       <h3 className="text-xl font-bold text-gray-900">
-                        Stiftungssatzung der German University of Digital Science Foundation
+                        Stiftungssatzung der Digital Science Foundation
                       </h3>
                     </div>
                   </div>

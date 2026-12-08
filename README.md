@@ -1,6 +1,6 @@
-# German UDS Foundation Website
+# Digital Science Foundation Website
 
-This repository contains the Next.js project for the German University of Digital Science Foundation website. The site is inspired by [German UDS](https://german-uds.de) and [German UDS Innovation](https://innovation.german-uds.de), emphasizing a modular, scalable, and future-oriented design system.
+This repository contains the Next.js project for the Digital Science Foundation website. The site is inspired by [German UDS](https://german-uds.de) and [German UDS Innovation](https://innovation.german-uds.de), emphasizing a modular, scalable, and future-oriented design system.
 
 ---
 
@@ -146,7 +146,7 @@ Contributions are welcome! Please open an issue or submit a pull request for imp
 
 ## 📬 Contact
 
-For questions about German UDS Foundation, please contact:   
+For questions about Digital Science Foundation, please contact:   
 
 - [Prof. Dr. Mike Friedrichsen](mailto:mike.friedrichsen@german-uds.de)
 

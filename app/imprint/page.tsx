@@ -25,7 +25,7 @@ export default function Imprint() {
         >
           <h2 className="text-2xl font-semibold mb-2">Company Information</h2>
           <address className="not-italic">
-            <strong>German UDS Foundation</strong><br />
+            <strong>Digital Science Foundation</strong><br />
             Marlene-Dietrich-Allee 14<br />
             14482 Potsdam<br />
             Germany

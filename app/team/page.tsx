@@ -459,7 +459,7 @@ export default function Team() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-gray-900">
-                    Statutes of the German University of Digital Science Foundation
+                    Statutes of the Digital Science Foundation
                   </h3>
                 </div>
               </div>
