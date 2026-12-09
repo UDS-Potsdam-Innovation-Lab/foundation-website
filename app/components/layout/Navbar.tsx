@@ -355,7 +355,7 @@ const Navbar = () => {
                       onClick={() =>
                         setOpenMobileDropdown(openMobileDropdown === item.name ? null : item.name)
                       }
-                      className="flex items-center justify-between w-full py-3 text-left text-[#001B3F] font-medium rounded-lg hover:bg-orange-50/80 transition-colors"
+                      className="flex items-center justify-between w-full px-3 py-3 text-left text-[#001B3F] font-medium rounded-lg hover:bg-orange-50/80 transition-colors"
                     >
                       {item.name}
                       <ChevronDown
@@ -376,7 +376,7 @@ const Navbar = () => {
                             <Link
                               key={sub.href}
                               href={sub.href}
-                              className="block py-2.5 text-sm text-[#0a0f4a] hover:text-orange-600"
+                              className="block px-3 py-2.5 text-sm text-[#0a0f4a] rounded-lg hover:bg-orange-50/80 hover:text-orange-600 transition-colors"
                               onClick={(e) => {
                                 handleAnchorClick(e, sub.href);
                                 setIsOpen(false);
@@ -394,7 +394,7 @@ const Navbar = () => {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="block py-3 text-[#001B3F] font-medium rounded-lg hover:bg-orange-50/80 transition-colors"
+                    className="block px-3 py-3 text-[#001B3F] font-medium rounded-lg hover:bg-orange-50/80 transition-colors"
                     onClick={() => setIsOpen(false)}
                   >
                     {item.name}
