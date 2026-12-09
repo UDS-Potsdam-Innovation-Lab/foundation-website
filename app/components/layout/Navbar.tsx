@@ -209,7 +209,7 @@ const Navbar = () => {
           <div className="flex items-center justify-between h-16">
             <Link
               href={currentLocale === 'en' ? '/' : `/${currentLocale}`}
-              className="logo-pill -mx-2 -my-1 flex-shrink-0 rounded-lg px-2 py-1 transition-opacity hover:opacity-90"
+              className="flex-shrink-0 transition-opacity hover:opacity-90"
               aria-label="Home"
             >
               <Image
@@ -217,7 +217,15 @@ const Navbar = () => {
                 alt="Digital Science Foundation"
                 width={180}
                 height={40}
-                className="h-8 sm:h-10 w-auto"
+                className="h-8 sm:h-10 w-auto dark:hidden"
+                priority
+              />
+              <Image
+                src="/UDS_foundation_logo_neg-on-DarkBlue_rgb.png"
+                alt="Digital Science Foundation"
+                width={180}
+                height={40}
+                className="hidden h-8 sm:h-10 w-auto dark:block"
                 priority
               />
             </Link>
