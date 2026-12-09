@@ -25,10 +25,10 @@ const Card = ({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, y: 36, scale: 0.96 }}
+      whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={{ once: true, margin: '-40px' }}
-      transition={{ delay, duration: 0.5, ease: 'easeOut' }}
+      transition={{ delay, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       className={`
         p-6 rounded-2xl border border-white/10
         transition-all duration-300 ease-out
