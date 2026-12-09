@@ -191,7 +191,7 @@ const Navbar = () => {
   };
 
   const navBarBg = scrolled ? 'glass-panel' : 'bg-white/80 backdrop-blur-md border-b border-white/20';
-  const linkBase = 'relative text-[#001B3F] px-3 py-2 text-sm font-medium transition-colors duration-200 rounded-lg';
+  const linkBase = 'relative whitespace-nowrap text-[#001B3F] px-2.5 py-2 text-sm font-medium transition-colors duration-200 rounded-lg';
   const linkHover = 'hover:text-orange-600 hover:bg-orange-50/80';
   const linkActive = 'text-orange-600';
 
@@ -220,8 +220,8 @@ const Navbar = () => {
             </Link>
 
             {/* Desktop Menu */}
-            <div className="hidden md:block">
-              <div className="ml-10 flex items-center gap-1" role="menubar">
+            <div className="hidden xl:block">
+              <div className="ml-6 flex items-center gap-0.5 2xl:gap-1" role="menubar">
                 {navItems.map((item) => (
                   <div
                     key={item.name}
@@ -292,7 +292,7 @@ const Navbar = () => {
                 ))}
 
                 {/* Language Switcher */}
-                <div className="ml-8 pl-6 border-l border-gray-200 flex items-center gap-2 text-sm font-medium">
+                <div className="ml-4 pl-4 border-l border-gray-200 flex items-center gap-2 text-sm font-medium">
                   <button
                     onClick={() => switchLocale('en')}
                     className={`px-2.5 py-1.5 rounded-lg transition-colors ${
@@ -320,7 +320,7 @@ const Navbar = () => {
             {/* Hamburger (mobile) */}
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className={`md:hidden p-2 rounded-xl transition-colors ${
+              className={`xl:hidden p-2 rounded-xl transition-colors ${
                 isOpen ? 'bg-orange-100 text-orange-600' : 'text-[#001B3F] hover:bg-gray-100'
               }`}
               aria-label="Toggle menu"
@@ -345,7 +345,7 @@ const Navbar = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden glass-panel border-t border-white/30 shadow-lg overflow-hidden pb-[max(1rem,env(safe-area-inset-bottom))]"
+            className="xl:hidden glass-panel border-t border-white/30 shadow-lg overflow-hidden pb-[max(1rem,env(safe-area-inset-bottom))]"
           >
             <div className="px-4 pt-4 pb-2 space-y-1 max-h-[70vh] overflow-y-auto">
               {navItems.map((item) =>
