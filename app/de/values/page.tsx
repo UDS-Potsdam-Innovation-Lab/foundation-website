@@ -32,31 +32,31 @@ export default function Values() {
     {
       title: "Bildung neu denken",
       description: "Traditionelle Bildungsmodelle transformieren, um den Anforderungen des digitalen Zeitalters gerecht zu werden",
-      image: "/beliefs1.png",
+      image: "/beliefs1.webp",
       icon: GraduationCap,
     },
     {
       title: "Visionäre unterstützen",
       description: "Innovative Denker befähigen, die Zukunft der digitalen Bildung zu gestalten",
-      image: "/beliefs2.png",
+      image: "/beliefs2.webp",
       icon: Sparkles,
     },
     {
       title: "Digitale Bildung etablieren",
       description: "Zugang zu hochwertiger Bildung über fortschrittliche digitale Plattformen zu ermöglichen",
-      image: "/beliefs3.png",
+      image: "/beliefs3.webp",
       icon: Lightbulb,
     },
     {
       title: "Globale Bildung ermöglichen",
       description: "Geografische Barrieren überwinden, um eine weltweite Lerngemeinschaft zu schaffen",
-      image: "/beliefs4.png",
+      image: "/beliefs4.webp",
       icon: Globe,
     },
     {
       title: "Mensch & KI harmonisieren",
       description: "Ein ausgewogenes Zusammenspiel von künstlicher Intelligenz und Bildung fördern",
-      image: "/beliefs5.png",
+      image: "/beliefs5.webp",
       icon: Users,
     },
   ];

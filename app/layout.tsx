@@ -7,12 +7,13 @@ import BackToTopButton from './components/ui/BackToTopButton';
 import ErrorBoundary from './components/ErrorBoundary';
 import LangSetter from '@/components/LangSetter';
 import CookieBanner from '@/components/CookieBanner';
+import { homeMeta } from '@/lib/page-meta';
 
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ds-foundation.de'),
-  title: 'Digital Science Foundation',
+  title: { default: 'Digital Science Foundation', template: '%s | Digital Science Foundation' },
   description:
     'The Digital Science Foundation supports digital science, research and education.',
   openGraph: {
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
       'The Digital Science Foundation supports digital science, research and education.',
     images: ['/UDS_foundation_logo_pos_rgb.png'],
   },
+  alternates: homeMeta('en').alternates,
   twitter: { card: 'summary' },
   icons: { icon: '/favicon.png' },
 };
@@ -34,6 +36,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        {/* Static export (GitHub Pages) cannot set HTTP headers, so the CSP is a meta tag. */}
+        <meta
+          httpEquiv="Content-Security-Policy"
+          content="frame-src https://www.google.com https://www.gstatic.com https://maps.google.com https://maps.gstatic.com"
+        />
+      </head>
       <body>
         <a
           href="#main-content"
