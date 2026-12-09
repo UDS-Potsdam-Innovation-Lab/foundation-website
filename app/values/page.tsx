@@ -33,31 +33,31 @@ export default function Values() {
     {
       title: "Rethinking Education",
       description: "Transforming traditional education models to meet the demands of the digital age",
-      image: "/beliefs1.png",
+      image: "/beliefs1.webp",
       icon: GraduationCap,
     },
     {
       title: "Supporting Visionaries",
       description: "Empowering innovative thinkers who shape the future of digital education",
-      image: "/beliefs2.png",
+      image: "/beliefs2.webp",
       icon: Sparkles,
     },
     {
       title: "Digital Education",
       description: "Making quality education accessible through cutting-edge digital platforms",
-      image: "/beliefs3.png",
+      image: "/beliefs3.webp",
       icon: Lightbulb,
     },
     {
       title: "Global Education",
       description: "Breaking down geographical barriers to create a worldwide learning community",
-      image: "/beliefs4.png",
+      image: "/beliefs4.webp",
       icon: Globe,
     },
     {
       title: "Harmony between AI and Humans",
       description: "Fostering a balanced integration of artificial intelligence in education",
-      image: "/beliefs5.png",
+      image: "/beliefs5.webp",
       icon: Users,
     },
   ];
