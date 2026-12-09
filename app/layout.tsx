@@ -12,6 +12,10 @@ import { homeMeta } from '@/lib/page-meta';
 
 const inter = Inter({ subsets: ['latin'] });
 
+// Runs before first paint so the page never flashes the wrong theme. Must stay in sync with
+// THEME_STORAGE_KEY / resolveTheme in app/components/layout/theme.ts.
+const themeInitScript = `(function(){try{var t=localStorage.getItem('theme');var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('dark');}catch(e){}})();`;
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://ds-foundation.de'),
   title: { default: 'Digital Science Foundation', template: '%s | Digital Science Foundation' },
@@ -36,13 +40,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         {/* Static export (GitHub Pages) cannot set HTTP headers, so the CSP is a meta tag. */}
         <meta
           httpEquiv="Content-Security-Policy"
           content="frame-src https://www.google.com https://www.gstatic.com https://maps.google.com https://maps.gstatic.com"
         />
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body>
         <a

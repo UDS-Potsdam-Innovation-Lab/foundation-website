@@ -23,11 +23,41 @@
   --content-card-shadow-hover: 0 20px 40px -12px rgba(30, 64, 175, 0.15), 0 0 0 1px rgba(234, 88, 12, 0.08);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #1e3a8a;
-    --text: #ffffff;
-  }
+/*
+ * Dark theme. The `dark` class is set on <html> by the inline script in app/layout.tsx
+ * (before first paint) and by the settings menu in the navbar. Light mode is untouched:
+ * everything below only applies under `.dark`.
+ */
+.dark {
+  color-scheme: dark;
+  --background: #0b1222;
+  --text-body: #cbd5e1;
+  --page-gradient: linear-gradient(to bottom, #0b1222, #0f1b36);
+  --glass-bg: rgba(15, 23, 42, 0.8);
+  --glass-border: rgba(148, 163, 184, 0.14);
+  --content-card-bg: #131c2e;
+  --content-card-border: rgba(148, 163, 184, 0.16);
+  --content-card-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.4), 0 8px 48px -8px rgba(0, 0, 0, 0.3);
+  --content-card-shadow-hover: 0 20px 40px -12px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(249, 115, 22, 0.15);
+
+  /* dark palette tokens */
+  --dm-surface: #131c2e;
+  --dm-surface-2: #1a2540;
+  --dm-surface-3: #22304f;
+  --dm-border: rgba(148, 163, 184, 0.18);
+  --dm-border-strong: rgba(148, 163, 184, 0.3);
+  --dm-heading: #f1f5f9;
+  --dm-text: #cbd5e1;
+  --dm-text-strong: #dbe3ee;
+  --dm-muted: #a3b1c6;
+  --dm-blue: #7cb1ff;
+  --dm-blue-strong: #a5c8ff;
+  --dm-orange: #fb923c;
+  --dm-orange-strong: #fdba74;
+  --dm-tint-blue: rgba(59, 130, 246, 0.14);
+  --dm-tint-blue-strong: rgba(59, 130, 246, 0.24);
+  --dm-tint-orange: rgba(249, 115, 22, 0.14);
+  --dm-tint-orange-strong: rgba(249, 115, 22, 0.24);
 }
 
 body {
@@ -252,4 +282,228 @@ body::-webkit-scrollbar {
 }
 main:focus {
   outline: none;
+}
+
+/* ------------------------------------------------------------------------
+ * Dark theme: remaps for the hard-coded light utilities used across the pages.
+ * `:where(.dark)` keeps the specificity of a plain utility, so these rules win
+ * over the original utility (they come later in the file) while hover/focus/
+ * group-hover variants keep their precedence. Light-only hover variants are
+ * remapped further below with a normal `.dark` prefix.
+ * Translucent whites (bg-white/5…/40) are left alone: they sit on dark heroes.
+ * ---------------------------------------------------------------------- */
+
+/* Shared component classes */
+.dark .gradient-text-content {
+  background: linear-gradient(135deg, #bfdbfe 0%, #7cb1ff 50%, #fb923c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.dark .hero-gradient {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.12) 0%, rgba(249, 115, 22, 0.1) 100%);
+}
+.dark .content-card:hover {
+  border-color: rgba(249, 115, 22, 0.35);
+}
+.dark .btn-outline {
+  border-color: #fb923c;
+  color: #fb923c;
+}
+.dark .btn-outline:hover {
+  color: #ffffff;
+}
+
+/* Backgrounds */
+:where(.dark) .bg-white,
+:where(.dark) .bg-white\/95,
+:where(.dark) .bg-white\/90 {
+  background-color: var(--dm-surface);
+}
+:where(.dark) .bg-white\/80 {
+  background-color: rgba(19, 28, 46, 0.8);
+}
+:where(.dark) .bg-white\/70 {
+  background-color: rgba(19, 28, 46, 0.7);
+}
+:where(.dark) .bg-gray-50 {
+  background-color: var(--dm-surface);
+}
+:where(.dark) .bg-gray-50\/50 {
+  background-color: rgba(26, 37, 64, 0.5);
+}
+:where(.dark) .bg-gray-100 {
+  background-color: var(--dm-surface-2);
+}
+:where(.dark) .bg-gray-200,
+:where(.dark) .bg-gray-300 {
+  background-color: var(--dm-surface-3);
+}
+:where(.dark) .bg-orange-50 {
+  background-color: var(--dm-tint-orange);
+}
+:where(.dark) .bg-orange-100 {
+  background-color: var(--dm-tint-orange-strong);
+}
+:where(.dark) .bg-blue-50,
+:where(.dark) .bg-sky-50 {
+  background-color: var(--dm-tint-blue);
+}
+:where(.dark) .bg-blue-100,
+:where(.dark) .bg-indigo-100 {
+  background-color: var(--dm-tint-blue-strong);
+}
+:where(.dark) .bg-\[\#dbeafe\],
+:where(.dark) .bg-\[\#bfdbfe\],
+:where(.dark) .bg-\[\#d7e7f8\] {
+  background-color: rgba(37, 99, 235, 0.22);
+}
+
+/* Gradient stops (only the colour of the stop is swapped; positions/other stops stay) */
+:where(.dark) .from-white {
+  --tw-gradient-from: #0b1222 var(--tw-gradient-from-position);
+}
+:where(.dark) .via-white {
+  --tw-gradient-stops: var(--tw-gradient-from), #131c2e var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+:where(.dark) .via-orange-50\/30 {
+  --tw-gradient-stops: var(--tw-gradient-from), rgba(249, 115, 22, 0.05) var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+:where(.dark) .to-blue-100 {
+  --tw-gradient-to: #0f1b36 var(--tw-gradient-to-position);
+}
+:where(.dark) .to-blue-50 {
+  --tw-gradient-to: #0d1730 var(--tw-gradient-to-position);
+}
+:where(.dark) .to-blue-50\/20 {
+  --tw-gradient-to: rgba(59, 130, 246, 0.06) var(--tw-gradient-to-position);
+}
+:where(.dark) .from-blue-50 {
+  --tw-gradient-from: #14213d var(--tw-gradient-from-position);
+}
+:where(.dark) .to-sky-50 {
+  --tw-gradient-to: #13263b var(--tw-gradient-to-position);
+}
+:where(.dark) .from-orange-50 {
+  --tw-gradient-from: #2a1c16 var(--tw-gradient-from-position);
+}
+:where(.dark) .to-orange-50 {
+  --tw-gradient-to: #2a1c16 var(--tw-gradient-to-position);
+}
+:where(.dark) .to-amber-50 {
+  --tw-gradient-to: #2a2014 var(--tw-gradient-to-position);
+}
+
+/* Text */
+:where(.dark) .text-gray-900,
+:where(.dark) .text-gray-800,
+:where(.dark) .text-\[\#001B3F\],
+:where(.dark) .text-\[\#0a0f4a\],
+:where(.dark) .text-\[\#000080\] {
+  color: var(--dm-heading);
+}
+:where(.dark) .text-\[\#0a0f4a\]\/90 {
+  color: rgba(241, 245, 249, 0.9);
+}
+:where(.dark) .text-gray-700 {
+  color: var(--dm-text-strong);
+}
+:where(.dark) .text-gray-600 {
+  color: var(--dm-text);
+}
+:where(.dark) .text-gray-500 {
+  color: var(--dm-muted);
+}
+:where(.dark) .text-\[\#0066FF\],
+:where(.dark) .text-blue-600,
+:where(.dark) .text-blue-500 {
+  color: var(--dm-blue);
+}
+:where(.dark) .text-orange-600 {
+  color: var(--dm-orange);
+}
+:where(.dark) .text-red-600 {
+  color: #f87171;
+}
+
+/* Borders & rings */
+:where(.dark) .border-gray-100,
+:where(.dark) .border-gray-200,
+:where(.dark) .border-gray-200\/80 {
+  border-color: var(--dm-border);
+}
+:where(.dark) .border-gray-300 {
+  border-color: var(--dm-border-strong);
+}
+:where(.dark) .border-blue-100 {
+  border-color: rgba(59, 130, 246, 0.28);
+}
+:where(.dark) .border-white\/20,
+:where(.dark) .border-white\/30 {
+  border-color: rgba(148, 163, 184, 0.12);
+}
+:where(.dark) .ring-black\/5 {
+  --tw-ring-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Light-only interactive variants */
+.dark .hover\:bg-white:hover,
+.dark .focus\:bg-white:focus {
+  background-color: var(--dm-surface-2);
+}
+.dark .focus\:text-black:focus {
+  color: var(--dm-heading);
+}
+.dark .hover\:bg-gray-100:hover,
+.dark .hover\:bg-gray-200:hover {
+  background-color: var(--dm-surface-3);
+}
+.dark .hover\:bg-gray-400:hover {
+  background-color: #475569;
+}
+.dark .hover\:bg-orange-50\/80:hover {
+  background-color: var(--dm-tint-orange);
+}
+.dark .group:hover .group-hover\:bg-orange-100 {
+  background-color: var(--dm-tint-orange-strong);
+}
+.dark .group:hover .group-hover\:bg-blue-100 {
+  background-color: var(--dm-tint-blue-strong);
+}
+.dark .hover\:text-gray-900:hover,
+.dark .hover\:text-gray-800:hover,
+.dark .hover\:text-\[\#001B3F\]:hover,
+.dark .group:hover .group-hover\:text-gray-800 {
+  color: #ffffff;
+}
+.dark .hover\:text-orange-600:hover {
+  color: var(--dm-orange);
+}
+.dark .hover\:text-orange-700:hover {
+  color: var(--dm-orange-strong);
+}
+.dark .hover\:text-blue-800:hover {
+  color: var(--dm-blue-strong);
+}
+.dark .group:hover .group-hover\:from-blue-100 {
+  --tw-gradient-from: #1b2c50 var(--tw-gradient-from-position);
+}
+.dark .group:hover .group-hover\:to-sky-100 {
+  --tw-gradient-to: #1a3350 var(--tw-gradient-to-position);
+}
+.dark .group:hover .group-hover\:from-orange-100 {
+  --tw-gradient-from: #3a2418 var(--tw-gradient-from-position);
+}
+.dark .group:hover .group-hover\:to-amber-100 {
+  --tw-gradient-to: #3a2a16 var(--tw-gradient-to-position);
+}
+.dark .group:hover .group-hover\:border-blue-300 {
+  border-color: rgba(96, 165, 250, 0.6);
+}
+.dark .group:hover .group-hover\:border-orange-300 {
+  border-color: rgba(251, 146, 60, 0.6);
+}
+
+/* Navbar logo: the positive logo needs a light backdrop on dark surfaces */
+.dark .logo-pill {
+  background-color: rgba(255, 255, 255, 0.94);
 }

@@ -7,6 +7,8 @@ import { usePathname } from 'next/navigation';
 import { useTranslation } from '../../../[locales]/useTranslation';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
+import SettingsMenu, { SettingsPanel } from './SettingsMenu';
+import { useThemePreference } from './theme';
 
 type NavItem = {
   name: string;
@@ -21,6 +23,7 @@ const Navbar = () => {
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);
   const pathname = usePathname();
+  const { preference: themePreference, setPreference: setThemePreference } = useThemePreference();
 
   const segments = pathname.split('/').filter(Boolean);
   const currentLocale = segments[0] === 'de' ? 'de' : 'en';
@@ -206,7 +209,7 @@ const Navbar = () => {
           <div className="flex items-center justify-between h-16">
             <Link
               href={currentLocale === 'en' ? '/' : `/${currentLocale}`}
-              className="flex-shrink-0 transition-opacity hover:opacity-90"
+              className="logo-pill -mx-2 -my-1 flex-shrink-0 rounded-lg px-2 py-1 transition-opacity hover:opacity-90"
               aria-label="Home"
             >
               <Image
@@ -291,28 +294,14 @@ const Navbar = () => {
                   </div>
                 ))}
 
-                {/* Language Switcher */}
-                <div className="ml-4 pl-4 border-l border-gray-200 flex items-center gap-2 text-sm font-medium">
-                  <button
-                    onClick={() => switchLocale('en')}
-                    className={`px-2.5 py-1.5 rounded-lg transition-colors ${
-                      currentLocale === 'en'
-                        ? 'bg-orange-100 text-orange-600 font-semibold'
-                        : 'text-gray-500 hover:text-[#001B3F] hover:bg-gray-100'
-                    }`}
-                  >
-                    EN
-                  </button>
-                  <button
-                    onClick={() => switchLocale('de')}
-                    className={`px-2.5 py-1.5 rounded-lg transition-colors ${
-                      currentLocale === 'de'
-                        ? 'bg-orange-100 text-orange-600 font-semibold'
-                        : 'text-gray-500 hover:text-[#001B3F] hover:bg-gray-100'
-                    }`}
-                  >
-                    DE
-                  </button>
+                {/* Settings: appearance + language */}
+                <div className="ml-4 pl-4 border-l border-gray-200 flex items-center">
+                  <SettingsMenu
+                    locale={currentLocale}
+                    theme={themePreference}
+                    onThemeChange={setThemePreference}
+                    onLocaleChange={switchLocale}
+                  />
                 </div>
               </div>
             </div>
@@ -324,6 +313,7 @@ const Navbar = () => {
                 isOpen ? 'bg-orange-100 text-orange-600' : 'text-[#001B3F] hover:bg-gray-100'
               }`}
               aria-label="Toggle menu"
+              aria-expanded={isOpen}
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                 {isOpen ? (
@@ -401,33 +391,17 @@ const Navbar = () => {
                   </Link>
                 )
               )}
-              <div className="flex gap-2 pt-4 border-t border-gray-200">
-                <button
-                  onClick={() => {
+              <div className="pt-4 mt-2 border-t border-gray-200 px-1">
+                <SettingsPanel
+                  size="lg"
+                  locale={currentLocale}
+                  theme={themePreference}
+                  onThemeChange={setThemePreference}
+                  onLocaleChange={(locale) => {
                     setIsOpen(false);
-                    switchLocale('en');
+                    switchLocale(locale);
                   }}
-                  className={`flex-1 py-2.5 rounded-xl text-sm font-medium transition-colors ${
-                    currentLocale === 'en'
-                      ? 'bg-orange-100 text-orange-600'
-                      : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
-                  }`}
-                >
-                  EN
-                </button>
-                <button
-                  onClick={() => {
-                    setIsOpen(false);
-                    switchLocale('de');
-                  }}
-                  className={`flex-1 py-2.5 rounded-xl text-sm font-medium transition-colors ${
-                    currentLocale === 'de'
-                      ? 'bg-orange-100 text-orange-600'
-                      : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
-                  }`}
-                >
-                  DE
-                </button>
+                />
               </div>
             </div>
           </motion.div>
