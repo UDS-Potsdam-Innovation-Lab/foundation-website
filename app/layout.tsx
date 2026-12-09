@@ -7,6 +7,7 @@ import BackToTopButton from './components/ui/BackToTopButton';
 import ErrorBoundary from './components/ErrorBoundary';
 import LangSetter from '@/components/LangSetter';
 import CookieBanner from '@/components/CookieBanner';
+import { MotionProvider, ScrollProgress } from './components/effects/ScrollEffects';
 import { homeMeta } from '@/lib/page-meta';
 
 const inter = Inter({ subsets: ['latin'] });
@@ -52,11 +53,14 @@ export default function RootLayout({
         </a>
         <LangSetter />
         <ErrorBoundary>
+          <MotionProvider>
+          <ScrollProgress />
           <Navbar />
           <main id="main-content" tabIndex={-1}>{children}</main>
           <Footer />
           <CookieBanner />
           <BackToTopButton />
+          </MotionProvider>
         </ErrorBoundary>
       </body>
     </html>
