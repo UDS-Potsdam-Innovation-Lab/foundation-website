@@ -58,10 +58,10 @@ export default function Team() {
       bio: 'Marie Greune-Martin ist Assistentin der Geschäftsführung an der German University of Digital Sciences und arbeitet dort seit Juni 2025. Sie hat einen Masterabschluss in Psychologie, studierte in Erfurt und Jena und absolvierte eine Zusatzqualifikation in Praktischer Personalwirtschaft. Vor ihrer Tätigkeit bei der German UDS arbeitete sie im Bildungssektor und unterstützte Schulen sowie die Entwicklung von Schülerinnen und Schülern.',
     },
     {
-      name: 'Dr. Astrid Abend',
+      name: 'Prof. Dr. Udo Mildenberger',
       title: 'Stiftungsrat',
       email: '',
-      image: '/Astrid%20Abend.jpg',
+      image: '/Udo%20Mildenberger.jpg',
       bio: '',
     },
     {

@@ -20,7 +20,6 @@ const Footer = () => {
         { name: currentLocale === 'de' ? 'Leitgedanken' : t.navbar.values, href: currentLocale === 'en' ? '/values' : `/${currentLocale}/values` },
         { name: currentLocale === 'en' ? 'Get Involved' : 'Engagement', href: currentLocale === 'en' ? '/support' : `/${currentLocale}/support` },
         { name: currentLocale === 'en' ? 'Funding' : 'Förderprogramme', href: currentLocale === 'en' ? '/funding' : `/${currentLocale}/funding` },
-        { name: t.navbar.ecosystem, href: currentLocale === 'en' ? '/ecosystem' : `/${currentLocale}/ecosystem` },
         { name: t.navbar.team, href: currentLocale === 'en' ? '/team' : `/${currentLocale}/team` },
       ],
     },

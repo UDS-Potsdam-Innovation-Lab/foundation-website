@@ -13,10 +13,6 @@ const PAGES: Record<string, Entry> = {
     en: ['Programs', 'Programs of the Digital Science Foundation.'],
     de: ['Programme', 'Programme der Digital Science Foundation.'],
   },
-  ecosystem: {
-    en: ['Ecosystem', 'The ecosystem around the Digital Science Foundation.'],
-    de: ['Ökosystem', 'Das Ökosystem rund um die Digital Science Foundation.'],
-  },
   funding: {
     en: ['Funding', 'Funding and financing of the Digital Science Foundation.'],
     de: ['Förderung', 'Förderung und Finanzierung der Digital Science Foundation.'],
