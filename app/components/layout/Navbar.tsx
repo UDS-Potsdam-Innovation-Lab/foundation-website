@@ -74,10 +74,6 @@ const Navbar = () => {
           href: `${basePath}/team#team-grid`,
         },
         {
-          name: currentLocale === 'en' ? 'Voices of the Foundation' : 'Stimmen der Stiftung',
-          href: `${basePath}/team#voices`,
-        },
-        {
           name: currentLocale === 'en' ? 'Statutes' : 'Stiftungssatzung',
           href: `${basePath}/team#statutes`,
         },

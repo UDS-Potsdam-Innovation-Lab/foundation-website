@@ -5,6 +5,9 @@ import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 import { ChevronLeft, ChevronRight, X, FileText, ArrowRight } from 'lucide-react';
 
+/** Vimeo videos hidden until the Vimeo account/embed settings are fixed. */
+const SHOW_VIDEOS = false;
+
 const VOICE_VIDEOS = [
   { title: 'Digitale Zukunft', description: 'Die technologische Welt von morgen gestalten und mit Vision denken', videoId: '1092448406' },
   { title: 'Lebenslanges Lernen', description: 'Bildung endet nie – sie entwickelt sich mit dir weiter', videoId: '1092448821' },
@@ -243,7 +246,7 @@ export default function Team() {
                     >
                       <X className="w-5 h-5" />
                     </button>
-                    {showVideo && teamMembers[currentIndex].videoUrl ? (
+                    {SHOW_VIDEOS && showVideo && teamMembers[currentIndex].videoUrl ? (
                       <div className="relative p-6 h-full flex flex-col">
                         <div className="relative w-full flex-1 min-h-0 rounded-xl overflow-hidden bg-black">
                           <iframe
@@ -318,7 +321,7 @@ export default function Team() {
                               Kontakt
                             </a>
                             )}
-                            {teamMembers[currentIndex].videoUrl && (
+                            {SHOW_VIDEOS && teamMembers[currentIndex].videoUrl && (
                               <button
                                 type="button"
                                 onClick={() => setShowVideo(true)}
@@ -370,7 +373,8 @@ export default function Team() {
           )}
 
           {/* Voices of the Foundation - Stimmen der Stiftung */}
-          <section id="voices" className="scroll-mt-24 py-10 sm:py-16 bg-gray-50/50">
+          {SHOW_VIDEOS && (
+<section id="voices" className="scroll-mt-24 py-10 sm:py-16 bg-gray-50/50">
             <div className="max-w-6xl mx-auto px-4 sm:px-6">
               <motion.div
                 initial={false}
@@ -441,6 +445,7 @@ export default function Team() {
               </div>
             </div>
           </section>
+)}
 
           {/* Stiftungssatzung - PDF download (Seitenende, ohne Überschrift) */}
           <section id="statutes" className="relative scroll-mt-24 py-8 overflow-hidden bg-gray-50/50">
