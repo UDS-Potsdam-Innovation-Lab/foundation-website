@@ -11,9 +11,9 @@ const VOICE_VIDEOS = [
   { title: 'Digital Resilience', description: 'Building adaptability and strength through digital empowerment', videoId: '1092449114' },
 ];
 
-/** Public file: Satzung German University of Digital Science Foundation June 2025 en.pdf */
+/** Public file: Satzung-Digital-Science-Foundation-2026-12-18.pdf */
 const STATUTES_PDF_HREF =
-  '/Satzung%20German%20University%20of%20Digital%20Science%20Foundation%20June%202025%20en.pdf';
+  '/Satzung-Digital-Science-Foundation-2026-12-18.pdf';
 
 export default function Team() {
   const [activeVideos, setActiveVideos] = useState<boolean[]>(Array(VOICE_VIDEOS.length).fill(false));
