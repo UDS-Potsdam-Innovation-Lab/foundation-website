@@ -11,23 +11,14 @@ import {
   Server,
   FileText,
   ArrowRight,
-  Building2,
   Globe,
   GraduationCap,
-  BookOpen,
 } from "lucide-react";
 
 const SUPPORT_ICONS = [HeartHandshake, Landmark, FolderKanban, Briefcase, FlaskConical, Server];
 
-const PURPOSE_ICONS = [Building2, Globe, GraduationCap, BookOpen];
+const PURPOSE_ICONS = [Globe, GraduationCap];
 const PURPOSES = [
-  {
-    title: "Unterstützung der German UDS",
-    description:
-      "Förderung und Finanzierung der German University of Digital Science sowie deren strategischen Initiativen und Partnerschaften",
-    image: "/support-german-uds.jpg",
-    objectPosition: "center top",
-  },
   {
     title: "Globale Zusammenarbeit",
     description:
@@ -41,13 +32,6 @@ const PURPOSES = [
       "Entwicklung virtueller Lernumgebungen und innovativer digitaler Bildungsplattformen",
     image: "/support-german-uds.jpg",
     objectPosition: "right center",
-  },
-  {
-    title: "open German UDS",
-    description:
-      "Bereitstellung leicht zugänglicher und hochwertiger digitaler Bildung über die Online-Lernplattform der German UDS",
-    image: "/support-german-uds.jpg",
-    objectPosition: "center bottom",
   },
 ];
 
@@ -131,8 +115,7 @@ export default function SupportPage() {
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">Unsere Schwerpunkte</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Erfahren Sie, wie Ihre Unterstützung die German UDS stärkt und die digitale Bildung
-              voranbringt
+              Erfahren Sie, wie Ihre Unterstützung die digitale Bildung voranbringt
             </p>
           </motion.div>
 
