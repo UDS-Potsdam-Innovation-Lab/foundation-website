@@ -27,7 +27,6 @@ export default function HeroBackground() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
   const orbY = useTransform(scrollYProgress, [0, 1], ['0%', '-12%']);
   const orbScale = useTransform(scrollYProgress, [0, 1], [1, 1.15]);
-  const cloudX = useTransform(scrollYProgress, [0, 1], ['0%', '-8%']);
 
   return (
     <div ref={ref} className="absolute inset-0 overflow-hidden" aria-hidden>
@@ -36,7 +35,7 @@ export default function HeroBackground() {
 
       <div className="absolute inset-y-0 right-[-6%] flex items-center lg:right-[2%]">
       <motion.div
-        className="relative aspect-square w-[min(120vh,70vw)]"
+        className="relative aspect-square w-[min(95vh,68vw)]"
         style={{ y: orbY, scale: orbScale }}
       >
         <svg viewBox="0 0 1000 1000" className="h-full w-full" role="presentation">
@@ -46,9 +45,6 @@ export default function HeroBackground() {
               <stop offset="100%" stopColor="#0a1a33" />
             </radialGradient>
             <clipPath id="hb-clip"><circle cx="500" cy="500" r="250" /></clipPath>
-            <filter id="hb-cloud" x="-30%" y="-30%" width="160%" height="160%">
-              <feGaussianBlur stdDeviation="8" />
-            </filter>
             <filter id="hb-shadow" x="-20%" y="-20%" width="140%" height="140%">
               <feGaussianBlur stdDeviation="22" />
             </filter>
@@ -65,6 +61,15 @@ export default function HeroBackground() {
             {NODES.map((n, i) => (
               <g key={i}>
                 <line x1={n.x1} y1={n.y1} x2={n.x2} y2={n.y2} stroke="#0f2744" strokeWidth="2" strokeLinecap="round" />
+                <motion.line
+                  x1={n.x1} y1={n.y1} x2={n.x2} y2={n.y2}
+                  stroke={n.accent ? '#ffb27a' : '#7fc4ff'}
+                  strokeWidth="3"
+                  strokeLinecap="round"
+                  strokeDasharray="14 200"
+                  animate={{ strokeDashoffset: [14, -120] }}
+                  transition={{ duration: 2.2 + (i % 4) * 0.5, repeat: Infinity, ease: 'linear', delay: n.delay }}
+                />
                 <motion.circle
                   cx={n.x2}
                   cy={n.y2}
@@ -89,33 +94,24 @@ export default function HeroBackground() {
             >
               <circle cx="500" cy="500" r="120" strokeDasharray="2 10" />
               <circle cx="500" cy="500" r="190" strokeDasharray="40 14 4 14" />
-              <path d="M300 420 L380 420 L420 380 L420 300" />
-              <path d="M700 580 L630 580 L590 620 L590 700" />
-              <path d="M330 640 L400 640 L440 600" />
-              <path d="M690 380 L620 380 L580 340" />
             </motion.g>
+            <g fill="none" strokeWidth="2.5" strokeLinecap="round" stroke="#7fc4ff" strokeDasharray="12 90">
+              {['M300 420 L380 420 L420 380 L420 300', 'M700 580 L630 580 L590 620 L590 700', 'M330 640 L400 640 L440 600 L440 520', 'M690 380 L620 380 L580 340 L580 280', 'M500 760 L500 640 L540 600'].map((d, i) => (
+                <motion.path
+                  key={d}
+                  d={d}
+                  stroke={i % 2 ? '#ffb27a' : '#7fc4ff'}
+                  animate={{ strokeDashoffset: [102, 0] }}
+                  transition={{ duration: 2.4 + i * 0.4, repeat: Infinity, ease: 'linear' }}
+                />
+              ))}
+            </g>
             {[...Array(14)].map((_, i) => (
               <circle key={i} cx={300 + ((i * 97) % 400)} cy={290 + ((i * 53) % 420)} r="3" fill={i % 3 === 0 ? '#f2762e' : '#6fa0d6'} opacity="0.8" />
             ))}
           </g>
         </svg>
 
-        {/* clouds drifting inside the orb */}
-        <motion.div className="absolute left-[25%] top-[25%] h-[50%] w-[50%] overflow-hidden rounded-full" style={{ x: cloudX }}>
-          <motion.svg
-            viewBox="0 0 500 500"
-            className="absolute inset-0 h-full w-full"
-            animate={{ x: ['-4%', '4%', '-4%'] }}
-            transition={{ duration: 28, repeat: Infinity, ease: 'easeInOut' }}
-          >
-            <g filter="url(#hb-cloud)" fill="#dbe8f3">
-              <ellipse cx="170" cy="350" rx="130" ry="42" opacity="0.55" />
-              <ellipse cx="300" cy="320" rx="110" ry="60" opacity="0.85" />
-              <ellipse cx="340" cy="270" rx="70" ry="50" opacity="0.9" />
-              <ellipse cx="230" cy="310" rx="70" ry="40" opacity="0.7" />
-            </g>
-          </motion.svg>
-        </motion.div>
       </motion.div>
       </div>
     </div>
