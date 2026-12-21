@@ -2,8 +2,7 @@
 
 import { useEffect } from 'react';
 import Head from 'next/head';
-import { ParallaxBg } from '@/app/components/effects/ScrollEffects';
-import Image from 'next/image';
+import HeroBackground from '@/app/components/effects/HeroBackground';
 import { motion } from 'framer-motion';
 import {
   ArrowRight,
@@ -91,19 +90,11 @@ export default function Page() {
       <main className="scroll-smooth">
         {/* Hero: full-screen dark theme with background image, text on the left */}
         <section className="relative overflow-hidden min-h-screen flex items-center bg-[#1a1f2e]">
-          <ParallaxBg className="absolute inset-0 z-0">
-            <Image
-              src="/abstract-bg.png"
-              alt=""
-              fill
-              className="object-cover object-center"
-              priority
-              sizes="100vw"
-              aria-hidden
-            />
+          <div className="absolute inset-0 z-0">
+            <HeroBackground />
             <div className="absolute inset-0 bg-gradient-to-r from-[#1a1f2e]/60 via-[#1a1f2e]/45 to-[#1a1f2e]/30" aria-hidden />
             <div className="absolute inset-0 bg-gradient-to-b from-[#1a1f2e]/25 via-transparent to-[#1a1f2e]/35" aria-hidden />
-          </ParallaxBg>
+          </div>
 
           <div className="relative w-full pt-32 pb-20 px-4 sm:px-6 lg:px-8 z-10">
             <div className="max-w-7xl mx-auto">
