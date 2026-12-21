@@ -14,19 +14,15 @@ import {
   ArrowRight,
   GraduationCap,
   Lightbulb,
-  Building2,
   Globe,
-  BookOpen,
 } from "lucide-react";
 
 const SUPPORT_ICONS = [HeartHandshake, Landmark, FolderKanban, Briefcase, FlaskConical, Server];
 
-const PURPOSE_ICONS = [Building2, Globe, GraduationCap, BookOpen];
+const PURPOSE_ICONS = [Globe, GraduationCap];
 const PURPOSES = [
-  { title: 'Unterstützung der German UDS', description: 'Förderung und Finanzierung der German University of Digital Science sowie deren strategischen Initiativen und Partnerschaften', image: '/support-german-uds.jpg', objectPosition: 'center top' },
   { title: 'Globale Zusammenarbeit', description: 'Förderung internationaler Partnerschaften und Kooperationen zur Weiterentwicklung der digitalen Bildung weltweit', image: '/support-german-uds.jpg', objectPosition: 'left center' },
   { title: 'Campus für Virtuelle Bildung (COVE)', description: 'Entwicklung virtueller Lernumgebungen und innovativer digitaler Bildungsplattformen', image: '/support-german-uds.jpg', objectPosition: 'right center' },
-  { title: 'open German UDS', description: 'Bereitstellung leicht zugänglicher und hochwertiger digitaler Bildung über die Online-Lernplattform der German UDS', image: '/support-german-uds.jpg', objectPosition: 'center bottom' },
 ];
 
 export default function FundingPage() {
