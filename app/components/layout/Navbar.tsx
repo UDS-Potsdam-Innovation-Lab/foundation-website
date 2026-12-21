@@ -141,7 +141,6 @@ const Navbar = () => {
         },
       ],
     },
-    { name: t.navbar.ecosystem, href: `${basePath}/ecosystem` },
     { name: t.navbar.contact, href: `${basePath}/contact` },
   ];
 

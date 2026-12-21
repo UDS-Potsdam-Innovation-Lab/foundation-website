@@ -13,7 +13,6 @@ import {
   Heart,
   MessageSquare,
   ChevronRight,
-  Globe2,
   GraduationCap,
 } from 'lucide-react';
 
@@ -68,14 +67,6 @@ export default function Page() {
       title: 'Kontakt',
       desc: 'Nehmen Sie Kontakt mit dem Stiftungsteam auf.',
       href: '/de/contact',
-      accent: 'blue',
-      large: false,
-    },
-    {
-      icon: Globe2,
-      title: 'Digital Science Ökosystem',
-      desc: 'Verstehen Sie das erweiterte Digital Science Ökosystem.',
-      href: '/de/ecosystem',
       accent: 'blue',
       large: false,
     },

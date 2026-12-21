@@ -13,7 +13,6 @@ import {
   Heart,
   MessageSquare,
   ChevronRight,
-  Globe2,
   GraduationCap,
 } from 'lucide-react';
 
@@ -68,14 +67,6 @@ export default function Page() {
       title: 'Contact',
       desc: 'Reach out to the Foundation team.',
       href: '/contact',
-      accent: 'blue',
-      large: false,
-    },
-    {
-      icon: Globe2,
-      title: 'Digital Science Ecosystem',
-      desc: 'Understand the broader Digital Science ecosystem.',
-      href: '/ecosystem',
       accent: 'blue',
       large: false,
     },

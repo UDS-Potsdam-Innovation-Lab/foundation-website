@@ -4,7 +4,7 @@ export const dynamic = 'force-static';
 
 const BASE = 'https://ds-foundation.de';
 const PAGES = [
-  '', 'what-we-do', 'programs', 'ecosystem', 'funding', 'get-involved',
+  '', 'what-we-do', 'programs', 'funding', 'get-involved',
   'global', 'support', 'team', 'values', 'contact', 'imprint', 'privacy',
 ];
 

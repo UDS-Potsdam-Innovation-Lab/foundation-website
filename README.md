@@ -28,8 +28,6 @@ app/
 │   └── page.tsx
 ├── what-we-do/               // Foundation Activities
 │   └── page.tsx
-├── ecosystem/                // Ecosystem & Participation
-│   └── page.tsx
 ├── global/                   // International Activities
 │   └── page.tsx
 ├── get-involved/             // Support & Participation
@@ -80,7 +78,6 @@ public/                       // Static assets (images, icons, etc.)
 - What We Do
   - Purpose
   - Support
-- Ecosystem
 - Global
 - Learn More
 - Team
