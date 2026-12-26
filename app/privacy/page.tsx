@@ -131,6 +131,10 @@ export default function PrivacyPolicy() {
             ),
           },
           {
+            title: 'Embedded YouTube Videos',
+            content: <>Videos on this website are hosted on YouTube, a service of Google Ireland Limited, and are only loaded after you click play (privacy-enhanced mode, youtube-nocookie.com). From that moment, your IP address and usage data are transmitted to Google, which may also process them in the USA and store information on your device. The legal basis is your consent (Art. 6(1)(a) GDPR). See the Google Privacy Policy at https://policies.google.com/privacy.</>,
+          },
+          {
             title: 'Changes to This Privacy Policy',
             content: (
               <>
