@@ -45,7 +45,7 @@ export default function RootLayout({
         {/* Static export (GitHub Pages) cannot set HTTP headers, so the CSP is a meta tag. */}
         <meta
           httpEquiv="Content-Security-Policy"
-          content="frame-src https://player.vimeo.com https://www.google.com https://www.gstatic.com https://maps.google.com https://maps.gstatic.com"
+          content="frame-src https://www.youtube-nocookie.com https://player.vimeo.com https://www.google.com https://www.gstatic.com https://maps.google.com https://maps.gstatic.com"
         />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>

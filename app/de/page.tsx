@@ -2,6 +2,7 @@
 
 import { useEffect } from 'react';
 import Head from 'next/head';
+import VideoSection from '@/app/components/VideoSection';
 import HeroBackground from '@/app/components/effects/HeroBackground';
 import { motion } from 'framer-motion';
 import {
@@ -166,6 +167,8 @@ export default function Page() {
             </motion.div>
           </motion.a>
         </section>
+
+        <VideoSection lang="de" />
 
         {/* Quick links – Discover More */}
         <section

@@ -117,6 +117,10 @@ export default function Datenschutz() {
             ),
           },
           {
+            title: 'Eingebettete YouTube-Videos',
+            content: <>Videos auf dieser Website werden über YouTube, einen Dienst der Google Ireland Limited, bereitgestellt und erst geladen, wenn Sie auf Abspielen klicken (erweiterter Datenschutzmodus, youtube-nocookie.com). Ab diesem Zeitpunkt werden Ihre IP-Adresse und Nutzungsdaten an Google übertragen; Google kann diese auch in den USA verarbeiten und Informationen auf Ihrem Gerät speichern. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Weitere Informationen: https://policies.google.com/privacy.</>,
+          },
+          {
             title: 'Änderungen dieser Datenschutzerklärung',
             content: (
               <>
