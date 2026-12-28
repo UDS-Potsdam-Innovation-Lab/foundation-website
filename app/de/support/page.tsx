@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import VideoSection from "@/app/components/VideoSection";
 import {
   HeartHandshake,
   Landmark,
@@ -163,6 +164,8 @@ export default function SupportPage() {
           </div>
         </div>
       </section>
+
+      <VideoSection lang="de" video="funding" />
 
       {/* Support options */}
       <section id="support-us" className="relative scroll-mt-24 py-20 overflow-hidden">
